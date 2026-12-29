@@ -1,0 +1,10 @@
+// Settings for the NUSA room service ("Play together"). Cloudflare reads this file when it puts nusa-rooms.js online.
+{
+  "name": "nusa-rooms",
+  "main": "nusa-rooms.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "vars": { "SITES": "https://amirulskteh-oss.github.io, http://localhost" },
+  "durable_objects": { "bindings": [{ "name": "ROOM", "class_name": "Room" }] },
+  "exports": { "Room": { "type": "durable-object", "storage": "sqlite" } }
+}
